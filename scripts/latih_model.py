@@ -81,6 +81,10 @@ def main():
         f"{ringkasan_baru['akurasi_arah_svr']:.2f}%"
     )
 
+    print("\n=== HASIL BASELINE NAIF ===")
+    print(f"  MAE Baseline: {ringkasan_baru['mae_baseline']:.6f}")
+    print(f"  RMSE Baseline: {ringkasan_baru['rmse_baseline']:.6f}")
+
     # -------------------------------------------------------
     # 3. Mengambil model aktif
     # -------------------------------------------------------
