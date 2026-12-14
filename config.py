@@ -16,7 +16,7 @@ DATABASE_URL = os.getenv("DATABASE_URL")
 TICKER = "IDR=X"
 TANGGAL_MULAI = "2016-01-01"
 
-# Validasi harga (PRD bagian 5.4)
+# Validasi harga 
 HARGA_MIN = 5000
 HARGA_MAX = 50000
 
